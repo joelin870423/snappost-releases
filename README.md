@@ -1,2 +1,2 @@
 # SnapPost Releases
-SnapPost 行銷快手 release distributions.
+SnapPost 公告快手 release distributions.
